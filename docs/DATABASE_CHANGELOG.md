@@ -4,7 +4,7 @@ What changed in the card database (the `catalog` release) for the app's users, n
 
 ## 2026-11-28
 
-167,779 cards (+11,091).
+167,800 cards (+11,112).
 
 **Simplified Chinese: 67 new sets** (6,740 cards; the language now has 91 sets)
 - Collect 151 (`151C`, 192 cards), with Poké Ball and Master Ball reverse holos as finishes (132 cards).
@@ -27,9 +27,12 @@ What changed in the card database (the `catalog` release) for the app's users, n
 - 101 wrong cards removed from BW Black Star Promos (`en:bwp-1`…`en:bwp-101`, each named after another promo); the 101 real promos `BW01`–`BW101` stay.
 - Exact release dates for 13 sets in all European languages: EX Ruby & Sapphire, Team Magma vs Team Aqua, Hidden Legends, FireRed & LeafGreen, Team Rocket Returns, Deoxys, Power Keepers, Diamond & Pearl, Mysterious Treasures, Secret Wonders, Legends Awakened, Stormfront, Team Up.
 - 53 editions that were missing (4,621 cards, English card names, no images): Italian 28 sets (2,645 cards: Fossil, Team Rocket, Neo, e-Card, EX, Diamond & Pearl, Platinum, HeartGold & SoulSilver, Call of Legends, McDonald's, POP), Spanish 13 (1,045), Portuguese 12 (931). Finishes follow Bulbapedia (e.g. no Reverse Holo in Spanish and Portuguese Diamond & Pearl).
-- Removed six editions that were never released in that language (494 cards): Legendary Treasures in German, Dark Explorers and Plasma Blast in Spanish, Evolutions in Portuguese, POP Series 7 and 9 in French.
+- Dragon Vault in Italian (Tesoro dei Draghi) and Portuguese (Cofre do Dragão), 21 cards each.
+- Removed seven editions that were never released in that language (515 cards): Legendary Treasures and Dragon Vault in German, Dark Explorers and Plasma Blast in Spanish, Evolutions in Portuguese, POP Series 7 and 9 in French.
 
 **Corrections**
+- McDonald's Collection 2013 (French only, `fr:2013bw`): released 13 October 2013 (was 1 November); four illustrators fixed to match the original prints (Leafeon and Glaceon Ryo Ueda, Flareon Suwama Chiaki, Eevee MAHOU).
+- 12 French Alolan cards (McDonald's 2018 and 2019) have a proper English name: Alolan Sandshrew, not Sandshrew d'Alola; Raichu d'Alola had none.
 - Images of the Japanese Diamond & Pearl sets Moonlit Pursuit (`DP4m`), `dp2-sol`, `dad`, `cfm`, `dp2-bas` and `dp5`: 298 cards now show their own card; some showed another card (Omastar Lv.53 showed a Bronzong).
 - 153 Japanese cards now have their printed number, so their id changes (`ja:hab-Cardmarket569472` → `ja:hab-001`): Hail Blizzard (51), Intense Fight in the Destroyed Sky (91), Shaymin LV.X Collection Pack (11). From app 0.6.262 a collection shows the old card as replaced by the new one.
 
