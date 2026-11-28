@@ -4,7 +4,7 @@ What changed in the card database (the `catalog` release) for the app's users, n
 
 ## 2026-11-28
 
-163,753 cards (+7,065).
+167,779 cards (+11,091).
 
 **Simplified Chinese: 67 new sets** (6,740 cards; the language now has 91 sets)
 - Collect 151 (`151C`, 192 cards), with Poké Ball and Master Ball reverse holos as finishes (132 cards).
@@ -17,6 +17,17 @@ What changed in the card database (the `catalog` release) for the app's users, n
 **EX Legend Maker in two more languages** (184 cards, no images)
 - Traditional Chinese EX 傳說的締造者 (`zh-tw:ex12`, 23 June 2006): 92 cards, Normal and Holo only (no Reverse Holo, no Pikachu Secret Rare). Pokémon have their Chinese name, trainers and energies the English one.
 - Italian EX La Leggenda di Mew (`it:ex12`): all 93 cards with Reverse Holo (it had only Pikachu δ).
+
+**English sets checked against Bulbapedia's set pages** (171 sets)
+- Holo rares listed as plain Rare now have the holo rarity: 1,035 cards, 4,138 with their French, German, Italian, Spanish and Portuguese versions (Base Set to Sun & Moon).
+- Pokémon-ex of the EX, Black & White and POP sets are Rare Holo ex (194 cards; 661 with translations), not Rare.
+- One name per language for holo rares: Rare Holo becomes Holo Rare, Selten, Holografisch becomes Holografisch Selten (642 cards, mostly Diamond & Pearl).
+- Alph Lithographs (`hgss1-ONE`–`hgss4-FOUR`) are Secret Rare; three Pokémon-GX (`sm2-92`, `sm3-39`, `sm3.5-10`) are Ultra Rare; `bw10-94` is ACE SPEC Rare.
+- DP Black Star Promos DP45–DP47 are Charizard G LV.X, Garchomp C LV.X and Rayquaza C LV.X (were missing LV.X and listed as Common), in English and German.
+- 101 wrong cards removed from BW Black Star Promos (`en:bwp-1`…`en:bwp-101`, each named after another promo); the 101 real promos `BW01`–`BW101` stay.
+- Exact release dates for 13 sets in all European languages: EX Ruby & Sapphire, Team Magma vs Team Aqua, Hidden Legends, FireRed & LeafGreen, Team Rocket Returns, Deoxys, Power Keepers, Diamond & Pearl, Mysterious Treasures, Secret Wonders, Legends Awakened, Stormfront, Team Up.
+- 53 editions that were missing (4,621 cards, English card names, no images): Italian 28 sets (2,645 cards: Fossil, Team Rocket, Neo, e-Card, EX, Diamond & Pearl, Platinum, HeartGold & SoulSilver, Call of Legends, McDonald's, POP), Spanish 13 (1,045), Portuguese 12 (931). Finishes follow Bulbapedia (e.g. no Reverse Holo in Spanish and Portuguese Diamond & Pearl).
+- Removed six editions that were never released in that language (494 cards): Legendary Treasures in German, Dark Explorers and Plasma Blast in Spanish, Evolutions in Portuguese, POP Series 7 and 9 in French.
 
 **Corrections**
 - Images of the Japanese Diamond & Pearl sets Moonlit Pursuit (`DP4m`), `dp2-sol`, `dad`, `cfm`, `dp2-bas` and `dp5`: 298 cards now show their own card; some showed another card (Omastar Lv.53 showed a Bronzong).
