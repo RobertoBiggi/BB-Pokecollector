@@ -4,21 +4,24 @@ What changed in the card database (the `catalog` release) for the app's users, n
 
 ## 2026-11-28
 
-168,310 cards (+11,624).
+169,137 cards (+12,451).
 
-**Simplified Chinese: 69 new sets** (7,250 cards; the language now has 93 sets)
+**Simplified Chinese: 69 new sets** (7,573 new cards; the language now has 93 sets)
 - 67 sets from CardTrader and Cardmarket: Collect 151 (`151C`, 192 cards), CSV1–CSV7 and CSV9.5, CS1.5–CS6.5, CSM1a–c, CSM1.5, CSM2a–c, CSM2.5, Gem Pack Vol.1–6, the Special Packs CSVL1, CSVL2 and CSVN, decks and gift boxes. English name, number, rarity and, for most, Cardmarket price and image.
-- Collect 151 has Poké Ball and Master Ball reverse holos (132 cards). CSV8 and CSV9.5 reverse holos have their own CardTrader link.
+- Collect 151 (17 January 2025): every Common, Uncommon and Rare card has Poké Ball and Master Ball reverse holos (139 cards); 118 is Goldeen and 119 Seaking (Seaking was at 118). CSV5 has Master Ball reverse holos (114 cards); CSV8 and CSV9.5 reverse holos have their own CardTrader link.
 - 36 cards that exist only on CardTrader (no price), e.g. Collect 151 Pikachu 171–173 and Seaking 119.
 - Start Deck 100 (`SI`, 433 cards, 17 May 2024) and Pokémon Card Game Battle Academy (`svl`, 74 cards, 16 January 2026), from Bulbapedia's Simplified Chinese lists: English name and number, no rarity, image or price; 340 with their illustrator.
 - 30th Celebration (`30thC`): the three Mew RGB Rare added, 165 rarities, Unown (was Ukown), 101–103 in the right order (Ultra Ball, Poké Pad, Switch), 89 illustrators.
-- Release dates for 37 sets that had none (6,101 cards): CS1–CS6.5, CSM1.5–CSM2.5, CSV1–CSV9.5, Gem Pack Vol.2–5.
-- Chinese cards with an image: 77.4% (was 69.9%; most new cards from Bulbapedia have no image).
+- From Bulbapedia's mainland China pages: 4,088 illustrators (almost every set), rarities for CSV8–CSV10 (811 cards), 245 more SV-P promos, and name fixes (Sandygast, Payapa Berry, Koraidon, Flaaffy, Nidoran♀/♂).
+- 68 tournament prizes without a promo number (S-P and SM-P: Poké Ball, Great Ball, Rare Candy, Victory Proof, Victory Decoration, Pal Pad, one card per placement), with their image from pokumon.com.
+- Release dates for 55 sets: the CS, CSM and CSV sets (Storming Emergence 28 October 2022), Gem Pack Vol.1–6, the Theme Packs, Happy Sets and Gallant Galaxy V Starter Deck.
+- Chinese cards with an image: 76.6% (was 69.9%; most new cards from Bulbapedia have no image).
 
-**New editions in other languages** (4,847 cards, English card names, no images)
+**New editions in other languages** (5,351 cards, English card names, no images)
 - Italian: 30 sets (2,758 cards): Fossil, Team Rocket, Neo Discovery/Revelation/Destiny, Expedition, Aquapolis, the EX sets, Diamond & Pearl, Platinum, HeartGold & SoulSilver, Call of Legends, EX Legend Maker (all 93 cards, was 1), Dragon Vault, McDonald's and POP.
 - Spanish: 13 sets (1,045 cards). Portuguese: 13 sets (952 cards), including Dragon Vault.
-- Traditional Chinese: EX Legend Maker (`zh-tw:ex12`, 92 cards, 23 June 2006, Normal and Holo only).
+- Traditional Chinese: EX Legend Maker (`zh-tw:ex12`, 92 cards, 23 June 2006, Normal and Holo only). Legendary Clash (`AS6a`, `AS6b`) has 327 illustrators.
+- Thai: Legendary Clash (`th:AS6a`, `th:AS6b`, 504 cards, 24 May 2020), English names, 327 with their illustrator.
 - Finishes follow Bulbapedia (e.g. no Reverse Holo in Spanish and Portuguese Diamond & Pearl).
 
 **Removed** (616 cards)
@@ -36,7 +39,7 @@ What changed in the card database (the `catalog` release) for the app's users, n
 - Alph Lithographs are Secret Rare; three Pokémon-GX Ultra Rare; `bw10-94` ACE SPEC Rare; DP45–DP47 Holo Rare LV.X.
 - 139 Japanese cards filled (Ultra Rare, Hyper rare, Special illustration rare, Triple Rare, Character Super Rare).
 
-**Illustrators** (3,685 cards filled, 58 corrected)
+**Illustrators** (5,414 existing cards filled, 58 corrected; new cards come with theirs)
 - From Bulbapedia's card pages, 3,555 of them Japanese; corrections such as Takumi Akabane (was Tokumi Akabane) and Satoshi Ito (was Satoshi Ohta).
 - McDonald's Collection 2013 (French): Leafeon and Glaceon Ryo Ueda, Flareon Suwama Chiaki, Eevee MAHOU, as in their original prints.
 
