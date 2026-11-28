@@ -4,42 +4,53 @@ What changed in the card database (the `catalog` release) for the app's users, n
 
 ## 2026-11-28
 
-167,800 cards (+11,112).
+168,310 cards (+11,624).
 
-**Simplified Chinese: 67 new sets** (6,740 cards; the language now has 91 sets)
-- Collect 151 (`151C`, 192 cards), with Poké Ball and Master Ball reverse holos as finishes (132 cards).
-- CSV1–CSV7 and CSV9.5, CS1.5–CS6.5 (CS5a/b, CS6a/b, the .5 sets and promo packs), CSM1a–c, CSM1.5, CSM2a–c, CSM2.5, Gem Pack Vol.1–6, the Special Packs CSVL1, CSVL2 and CSVN, plus decks and gift boxes.
-- Cards have their English name, number, rarity, Cardmarket price and, for most, an image. Chinese cards with an image: 79.3% (was 69.9%).
-- CSV8 and CSV9.5: Poké Ball and Master Ball reverse holos now have their own CardTrader link.
-- 36 cards that exist only on CardTrader (no Cardmarket price), e.g. Collect 151 Pikachu 171–173 and Seaking 119.
-- Gallant Galaxy V Starter Deck (`CS5D`, 161), Arceus & Dialga & Palkia-GX Gift Box (`CSMA`, 19) and Eevee GX Gift Box (`CSH`, 9) cards have their printed number and image, so their id changes (`zh-cn:CS5D-Cardmarket882279` → `zh-cn:CS5D-001`); collections show the old card as replaced.
+**Simplified Chinese: 69 new sets** (7,250 cards; the language now has 93 sets)
+- 67 sets from CardTrader and Cardmarket: Collect 151 (`151C`, 192 cards), CSV1–CSV7 and CSV9.5, CS1.5–CS6.5, CSM1a–c, CSM1.5, CSM2a–c, CSM2.5, Gem Pack Vol.1–6, the Special Packs CSVL1, CSVL2 and CSVN, decks and gift boxes. English name, number, rarity and, for most, Cardmarket price and image.
+- Collect 151 has Poké Ball and Master Ball reverse holos (132 cards). CSV8 and CSV9.5 reverse holos have their own CardTrader link.
+- 36 cards that exist only on CardTrader (no price), e.g. Collect 151 Pikachu 171–173 and Seaking 119.
+- Start Deck 100 (`SI`, 433 cards, 17 May 2024) and Pokémon Card Game Battle Academy (`svl`, 74 cards, 16 January 2026), from Bulbapedia's Simplified Chinese lists: English name and number, no rarity, image or price; 340 with their illustrator.
+- 30th Celebration (`30thC`): the three Mew RGB Rare added, 165 rarities, Unown (was Ukown), 101–103 in the right order (Ultra Ball, Poké Pad, Switch), 89 illustrators.
+- Release dates for 37 sets that had none (6,101 cards): CS1–CS6.5, CSM1.5–CSM2.5, CSV1–CSV9.5, Gem Pack Vol.2–5.
+- Chinese cards with an image: 77.4% (was 69.9%; most new cards from Bulbapedia have no image).
 
-**EX Legend Maker in two more languages** (184 cards, no images)
-- Traditional Chinese EX 傳說的締造者 (`zh-tw:ex12`, 23 June 2006): 92 cards, Normal and Holo only (no Reverse Holo, no Pikachu Secret Rare). Pokémon have their Chinese name, trainers and energies the English one.
-- Italian EX La Leggenda di Mew (`it:ex12`): all 93 cards with Reverse Holo (it had only Pikachu δ).
+**New editions in other languages** (4,894 cards, English card names, no images)
+- Italian: 30 sets (2,758 cards): Fossil, Team Rocket, Neo Discovery/Revelation/Destiny, Expedition, Aquapolis, the EX sets, Diamond & Pearl, Platinum, HeartGold & SoulSilver, Call of Legends, EX Legend Maker (all 93 cards, was 1), Dragon Vault, McDonald's and POP.
+- Spanish: 13 sets (1,045 cards). Portuguese: 13 sets (952 cards), including Dragon Vault.
+- Traditional Chinese: EX Legend Maker (`zh-tw:ex12`, 92 cards, 23 June 2006, Normal and Holo only).
+- Finishes follow Bulbapedia (e.g. no Reverse Holo in Spanish and Portuguese Diamond & Pearl).
 
-**English sets checked against Bulbapedia's set pages** (171 sets)
-- Holo rares listed as plain Rare now have the holo rarity: 1,035 cards, 4,138 with their French, German, Italian, Spanish and Portuguese versions (Base Set to Sun & Moon).
-- Pokémon-ex of the EX, Black & White and POP sets are Rare Holo ex (194 cards; 661 with translations), not Rare.
-- One name per language for holo rares: Rare Holo becomes Holo Rare, Selten, Holografisch becomes Holografisch Selten (642 cards, mostly Diamond & Pearl).
-- Alph Lithographs (`hgss1-ONE`–`hgss4-FOUR`) are Secret Rare; three Pokémon-GX (`sm2-92`, `sm3-39`, `sm3.5-10`) are Ultra Rare; `bw10-94` is ACE SPEC Rare.
-- DP Black Star Promos DP45–DP47 are Charizard G LV.X, Garchomp C LV.X and Rayquaza C LV.X (were missing LV.X and listed as Common), in English and German.
-- 101 wrong cards removed from BW Black Star Promos (`en:bwp-1`…`en:bwp-101`, each named after another promo); the 101 real promos `BW01`–`BW101` stay.
-- Exact release dates for 13 sets in all European languages: EX Ruby & Sapphire, Team Magma vs Team Aqua, Hidden Legends, FireRed & LeafGreen, Team Rocket Returns, Deoxys, Power Keepers, Diamond & Pearl, Mysterious Treasures, Secret Wonders, Legends Awakened, Stormfront, Team Up.
-- 53 editions that were missing (4,621 cards, English card names, no images): Italian 28 sets (2,645 cards: Fossil, Team Rocket, Neo, e-Card, EX, Diamond & Pearl, Platinum, HeartGold & SoulSilver, Call of Legends, McDonald's, POP), Spanish 13 (1,045), Portuguese 12 (931). Finishes follow Bulbapedia (e.g. no Reverse Holo in Spanish and Portuguese Diamond & Pearl).
-- Dragon Vault in Italian (Tesoro dei Draghi) and Portuguese (Cofre do Dragão), 21 cards each.
-- Removed seven editions that were never released in that language (515 cards): Legendary Treasures and Dragon Vault in German, Dark Explorers and Plasma Blast in Spanish, Evolutions in Portuguese, POP Series 7 and 9 in French.
+**Removed** (616 cards)
+- Seven editions never released in that language (515 cards): Legendary Treasures and Dragon Vault in German, Dark Explorers and Plasma Blast in Spanish, Evolutions in Portuguese, POP Series 7 and 9 in French.
+- 101 wrong cards in BW Black Star Promos (`en:bwp-1`…`101`, each named after another promo); the real `BW01`–`BW101` stay.
 
-**Illustrators and rarities from Bulbapedia's card pages**
-- 3,786 cards that had no illustrator now have one: 3,555 Japanese, the rest English, French, German, Italian, Spanish and Portuguese.
-- 19 illustrators corrected (54 cards with their translations), e.g. Takumi Akabane (was Tokumi Akabane), Satoshi Ito (was Satoshi Ohta), Tomoki Sone (was Tomomi Kaneko).
-- 139 Japanese cards that had no rarity now have one (Ultra Rare, Hyper rare, Special illustration rare, Triple Rare, Character Super Rare).
+**Changed ids** (collections show the old card as replaced by the new one from app 0.6.262)
+- 153 Japanese cards now have their printed number: Hail Blizzard (51), Intense Fight in the Destroyed Sky (91), Shaymin LV.X Collection Pack (11), e.g. `ja:hab-Cardmarket569472` → `ja:hab-001`.
+- 189 Simplified Chinese cards published earlier today got their printed number: `CS5D` (161), `CSMA` (19), `CSH` (9).
 
-**Corrections**
-- McDonald's Collection 2013 (French only, `fr:2013bw`): released 13 October 2013 (was 1 November); four illustrators fixed to match the original prints (Leafeon and Glaceon Ryo Ueda, Flareon Suwama Chiaki, Eevee MAHOU).
-- 12 French Alolan cards (McDonald's 2018 and 2019) have a proper English name: Alolan Sandshrew, not Sandshrew d'Alola; Raichu d'Alola had none.
-- Images of the Japanese Diamond & Pearl sets Moonlit Pursuit (`DP4m`), `dp2-sol`, `dad`, `cfm`, `dp2-bas` and `dp5`: 298 cards now show their own card; some showed another card (Omastar Lv.53 showed a Bronzong).
-- 153 Japanese cards now have their printed number, so their id changes (`ja:hab-Cardmarket569472` → `ja:hab-001`): Hail Blizzard (51), Intense Fight in the Destroyed Sky (91), Shaymin LV.X Collection Pack (11). From app 0.6.262 a collection shows the old card as replaced by the new one.
+**Rarities** (5,784 cards changed, 313 filled)
+- Holo rares that were plain Rare now have the holo rarity: 1,035 English cards, 4,138 with their French, German, Italian, Spanish and Portuguese versions.
+- Pokémon-ex of the EX, Black & White and POP sets are Rare Holo ex (194 cards, 661 with translations).
+- One name per language for holo rares: Holo Rare, Holografisch Selten… (642 cards, mostly Diamond & Pearl).
+- Alph Lithographs are Secret Rare; three Pokémon-GX Ultra Rare; `bw10-94` ACE SPEC Rare; DP45–DP47 Holo Rare LV.X.
+- 139 Japanese cards filled (Ultra Rare, Hyper rare, Special illustration rare, Triple Rare, Character Super Rare).
+
+**Illustrators** (3,685 cards filled, 58 corrected)
+- From Bulbapedia's card pages, 3,555 of them Japanese; corrections such as Takumi Akabane (was Tokumi Akabane) and Satoshi Ito (was Satoshi Ohta).
+- McDonald's Collection 2013 (French): Leafeon and Glaceon Ryo Ueda, Flareon Suwama Chiaki, Eevee MAHOU, as in their original prints.
+
+**Names**
+- DP Black Star Promos DP45–DP47 are Charizard G LV.X, Garchomp C LV.X and Rayquaza C LV.X (English and German).
+- 12 French Alolan cards (McDonald's 2018 and 2019) have a proper English name, e.g. Alolan Sandshrew (was Sandshrew d'Alola).
+
+**Release dates**
+- Exact Bulbapedia dates for 13 sets in all European languages: EX Ruby & Sapphire, Team Magma vs Team Aqua, Hidden Legends, FireRed & LeafGreen, Team Rocket Returns, Deoxys, Power Keepers, Diamond & Pearl, Mysterious Treasures, Secret Wonders, Legends Awakened, Stormfront, Team Up.
+- McDonald's Collection 2013 (French only): 13 October 2013 (was 1 November).
+
+**Images**
+- 298 cards of the Japanese Diamond & Pearl sets (Moonlit Pursuit, `dp2-sol`, `dad`, `cfm`, `dp2-bas`, `dp5`) show their own card; some showed another card (Omastar Lv.53 showed a Bronzong).
+- TCG cards with an image: 95.6% (was 99.8%), because the new Italian, Spanish and Portuguese editions have none.
 
 ## 2026-11-20
 
