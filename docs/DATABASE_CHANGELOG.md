@@ -4,8 +4,21 @@ What changed in the card database (`cards.sqlite`, the `catalog` release) and ho
 
 ## 2026-11-28
 
+The database now has 163,533 cards. It was rebuilt in full from the sources (all languages) and compared with the previous one before publishing: nothing else changed except what is listed here and the cards the sources added since the last rebuild.
+
+**Simplified Chinese (`zh-cn`): 67 sets from CardTrader and Cardmarket** (about 6,900 cards; the language now has 91 sets)
+- Collect 151 (`151C`, 188 cards) with its Master Ball reverse holos as variants (CardTrader blueprints only: Cardmarket has no product for them).
+- The booster sets CSV1-CSV7, CSV9.5, CS1.5-CS6.5 (CS5a/b, CS6a/b, the .5 sets and promo packs), CSM1a-c, CSM1.5, CSM2a-c, CSM2.5, the Gem Packs Vol.1-6 (`CBB1C`-`CBB6C`), the Special Packs (CSVL1, CSVL2, CSVN) and the decks and gift boxes CardTrader lists.
+- Cards have the English name from Cardmarket, number and rarity from CardTrader; most have an image (Chinese cards with an image: 79.5%, was 69.9%).
+- CSV8 and CSV9.5 cards now carry their Poké Ball and Master Ball reverse holo blueprints.
+- Sets already in the database are unchanged: CS1a-CS4b, CSMPiC, and CSV8-CSV10 and 30th Anniversary (written by hand).
+
 **Corrections**
-- Omastar Lv.53 from Moonlit Pursuit (`ja:DP4m-169`, DPBP#169) showed a Bronzong from Temporal Forces: the Pokoin image found through its CardTrader blueprint (`140514_omastar-lv-53_homepage`) is a different card on Pokoin's CDN. It now uses Pokoin's real image of the card (`140514_omastar_homepage`), set by hand in the generator's `data/pokoin/image-overrides.tsv`.
+- Japanese Diamond & Pearl sets (Moonlit Pursuit `DP4m`, `dp2-sol`, `dad`, `cfm`, `dp2-bas`, `dp5`) take their Pokoin images from Pokoin's own set lists: their DPBP numbers were not read, so the images were guessed from CardTrader blueprints, and some were other cards (Omastar Lv.53, `ja:DP4m-169`, showed a Bronzong). This replaces the hand fix for Omastar published earlier the same day.
+- Hail Blizzard (`ja:hab`, 51 cards), Intense Fight in the Destroyed Sky (`ja:ifd`, 91) and Shaymin LV.X Collection Pack (`ja:pt5`, 11) have their printed numbers from CardTrader, so their ids change (`ja:hab-Cardmarket569472` is now `ja:hab-001`). The app shows the old card as replaced by the new one (same Cardmarket product) from the version released together with this database.
+
+**How it is built**
+- Every set that comes only from CardTrader/Cardmarket has a fixed id, recorded per CardTrader expansion in the generator's `data/cardtrader/extra-set-ids.tsv`: a code change on CardTrader (Mewtwo vs Genesect Deck Kit went from `mg` to `mgd`) no longer changes card ids.
 
 ## 2026-11-20
 
