@@ -16,7 +16,7 @@
 <rect x="370" y="84" width="108" height="26" rx="4" fill="#4c1"/>
 <text x="424.0" y="101" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="12" fill="#fff" text-anchor="middle">99.2%</text>
 <rect x="490" y="84" width="108" height="26" rx="4" fill="#dfb317"/>
-<text x="544.0" y="101" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="12" fill="#fff" text-anchor="middle">94.5%</text>
+<text x="544.0" y="101" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="12" fill="#fff" text-anchor="middle">94.7%</text>
 <rect x="610" y="84" width="108" height="26" rx="4" fill="#4c1"/>
 <text x="664.0" y="101" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="12" fill="#fff" text-anchor="middle">99.7%</text>
 <text x="18" y="135" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="12" fill="#24292f">OCG</text>
@@ -25,9 +25,9 @@
 <rect x="250" y="118" width="108" height="26" rx="4" fill="#4c1"/>
 <text x="304.0" y="135" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="12" fill="#fff" text-anchor="middle">99.6%</text>
 <rect x="370" y="118" width="108" height="26" rx="4" fill="#fe7d37"/>
-<text x="424.0" y="135" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="12" fill="#fff" text-anchor="middle">91.9%</text>
+<text x="424.0" y="135" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="12" fill="#fff" text-anchor="middle">92.4%</text>
 <rect x="490" y="118" width="108" height="26" rx="4" fill="#e05d44"/>
-<text x="544.0" y="135" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="12" fill="#fff" text-anchor="middle">50.2%</text>
+<text x="544.0" y="135" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="12" fill="#fff" text-anchor="middle">63.0%</text>
 <rect x="610" y="118" width="108" height="26" rx="4" fill="#dfb317"/>
 <text x="664.0" y="135" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="12" fill="#fff" text-anchor="middle">94.6%</text>
 <text x="18" y="169" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="12" fill="#24292f">Chinese</text>
@@ -58,9 +58,9 @@
 <rect x="250" y="220" width="108" height="26" rx="4" fill="#dfb317"/>
 <text x="304.0" y="237" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">93.7%</text>
 <rect x="370" y="220" width="108" height="26" rx="4" fill="#dfb317"/>
-<text x="424.0" y="237" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">94.1%</text>
+<text x="424.0" y="237" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">94.2%</text>
 <rect x="490" y="220" width="108" height="26" rx="4" fill="#e05d44"/>
-<text x="544.0" y="237" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">79.6%</text>
+<text x="544.0" y="237" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">81.8%</text>
 <rect x="610" y="220" width="108" height="26" rx="4" fill="#dfb317"/>
 <text x="664.0" y="237" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">93.5%</text>
 <text x="18" y="268" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" fill="#57606a">Green: under 1% missing · yellow: under 7% · orange: under 15% · red: more.</text>

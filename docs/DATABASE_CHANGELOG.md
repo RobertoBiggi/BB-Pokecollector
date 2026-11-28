@@ -30,6 +30,11 @@ What changed in the card database (the `catalog` release) for the app's users, n
 - Dragon Vault in Italian (Tesoro dei Draghi) and Portuguese (Cofre do Dragão), 21 cards each.
 - Removed seven editions that were never released in that language (515 cards): Legendary Treasures and Dragon Vault in German, Dark Explorers and Plasma Blast in Spanish, Evolutions in Portuguese, POP Series 7 and 9 in French.
 
+**Illustrators and rarities from Bulbapedia's card pages**
+- 3,786 cards that had no illustrator now have one: 3,555 Japanese, the rest English, French, German, Italian, Spanish and Portuguese.
+- 19 illustrators corrected (54 cards with their translations), e.g. Takumi Akabane (was Tokumi Akabane), Satoshi Ito (was Satoshi Ohta), Tomoki Sone (was Tomomi Kaneko).
+- 139 Japanese cards that had no rarity now have one (Ultra Rare, Hyper rare, Special illustration rare, Triple Rare, Character Super Rare).
+
 **Corrections**
 - McDonald's Collection 2013 (French only, `fr:2013bw`): released 13 October 2013 (was 1 November); four illustrators fixed to match the original prints (Leafeon and Glaceon Ryo Ueda, Flareon Suwama Chiaki, Eevee MAHOU).
 - 12 French Alolan cards (McDonald's 2018 and 2019) have a proper English name: Alolan Sandshrew, not Sandshrew d'Alola; Raichu d'Alola had none.
