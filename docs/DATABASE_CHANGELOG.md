@@ -6,7 +6,7 @@ What changed in the card database (`cards.sqlite`, the `catalog` release) and ho
 
 The database now has 163,533 cards. It was rebuilt in full from the sources (all languages) and compared with the previous one before publishing: nothing else changed except what is listed here and the cards the sources added since the last rebuild.
 
-**Simplified Chinese (`zh-cn`): 67 sets from CardTrader and Cardmarket** (about 6,900 cards; the language now has 91 sets)
+**Simplified Chinese (`zh-cn`): 67 sets from CardTrader and Cardmarket** (6,704 cards; the language now has 91 sets)
 - Collect 151 (`151C`, 188 cards) with its Master Ball reverse holos as variants (CardTrader blueprints only: Cardmarket has no product for them).
 - The booster sets CSV1-CSV7, CSV9.5, CS1.5-CS6.5 (CS5a/b, CS6a/b, the .5 sets and promo packs), CSM1a-c, CSM1.5, CSM2a-c, CSM2.5, the Gem Packs Vol.1-6 (`CBB1C`-`CBB6C`), the Special Packs (CSVL1, CSVL2, CSVN) and the decks and gift boxes CardTrader lists.
 - Cards have the English name from Cardmarket, number and rarity from CardTrader; most have an image (Chinese cards with an image: 79.5%, was 69.9%).
