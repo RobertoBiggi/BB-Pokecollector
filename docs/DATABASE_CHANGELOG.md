@@ -2,6 +2,11 @@
 
 What changed in the card database (`cards.sqlite`, the `catalog` release) and how it is built, newest first. The generator lives in the separate `Card-collector-db-gen` repository; every entry comes from its history. Add an entry here whenever a new database is published.
 
+## 2026-11-28
+
+**Corrections**
+- Omastar Lv.53 from Moonlit Pursuit (`ja:DP4m-169`, DPBP#169) showed a Bronzong from Temporal Forces: the Pokoin image found through its CardTrader blueprint (`140514_omastar-lv-53_homepage`) is a different card on Pokoin's CDN. It now uses Pokoin's real image of the card (`140514_omastar_homepage`), set by hand in the generator's `data/pokoin/image-overrides.tsv`.
+
 ## 2026-11-20
 
 The database now has 156,688 cards. It was rebuilt in full from the sources (all languages) instead of patched, and compared with the previous one before publishing: nothing else changed except what is listed here.
