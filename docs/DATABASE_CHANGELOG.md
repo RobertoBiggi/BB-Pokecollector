@@ -4,13 +4,15 @@ What changed in the card database (the `catalog` release) for the app's users, n
 
 ## 2026-11-28
 
-163,717 cards (+7,029).
+163,753 cards (+7,065).
 
-**Simplified Chinese: 67 new sets** (6,704 cards; the language now has 91 sets)
-- Collect 151 (`151C`, 188 cards), with the Master Ball reverse holo as a finish.
+**Simplified Chinese: 67 new sets** (6,740 cards; the language now has 91 sets)
+- Collect 151 (`151C`, 192 cards), with Poké Ball and Master Ball reverse holos as finishes (132 cards).
 - CSV1–CSV7 and CSV9.5, CS1.5–CS6.5 (CS5a/b, CS6a/b, the .5 sets and promo packs), CSM1a–c, CSM1.5, CSM2a–c, CSM2.5, Gem Pack Vol.1–6, the Special Packs CSVL1, CSVL2 and CSVN, plus decks and gift boxes.
-- Cards have their English name, number, rarity, Cardmarket price and, for most, an image. Chinese cards with an image: 79.2% (was 69.9%).
+- Cards have their English name, number, rarity, Cardmarket price and, for most, an image. Chinese cards with an image: 79.3% (was 69.9%).
 - CSV8 and CSV9.5: Poké Ball and Master Ball reverse holos now have their own CardTrader link.
+- 36 cards that exist only on CardTrader (no Cardmarket price), e.g. Collect 151 Pikachu 171–173 and Seaking 119.
+- Gallant Galaxy V Starter Deck (`CS5D`, 161), Arceus & Dialga & Palkia-GX Gift Box (`CSMA`, 19) and Eevee GX Gift Box (`CSH`, 9) cards have their printed number and image, so their id changes (`zh-cn:CS5D-Cardmarket882279` → `zh-cn:CS5D-001`); collections show the old card as replaced.
 
 **EX Legend Maker in two more languages** (184 cards, no images)
 - Traditional Chinese EX 傳說的締造者 (`zh-tw:ex12`, 23 June 2006): 92 cards, Normal and Holo only (no Reverse Holo, no Pikachu Secret Rare). Pokémon have their Chinese name, trainers and energies the English one.
