@@ -15,7 +15,7 @@ What changed in the card database (the `catalog` release) for the app's users, n
 - Release dates for 37 sets that had none (6,101 cards): CS1–CS6.5, CSM1.5–CSM2.5, CSV1–CSV9.5, Gem Pack Vol.2–5.
 - Chinese cards with an image: 77.4% (was 69.9%; most new cards from Bulbapedia have no image).
 
-**New editions in other languages** (4,894 cards, English card names, no images)
+**New editions in other languages** (4,847 cards, English card names, no images)
 - Italian: 30 sets (2,758 cards): Fossil, Team Rocket, Neo Discovery/Revelation/Destiny, Expedition, Aquapolis, the EX sets, Diamond & Pearl, Platinum, HeartGold & SoulSilver, Call of Legends, EX Legend Maker (all 93 cards, was 1), Dragon Vault, McDonald's and POP.
 - Spanish: 13 sets (1,045 cards). Portuguese: 13 sets (952 cards), including Dragon Vault.
 - Traditional Chinese: EX Legend Maker (`zh-tw:ex12`, 92 cards, 23 June 2006, Normal and Holo only).
