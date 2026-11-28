@@ -4,7 +4,7 @@ What changed in the card database (`cards.sqlite`, the `catalog` release) and ho
 
 ## 2026-11-28
 
-The database now has 163,533 cards. It was rebuilt in full from the sources (all languages) and compared with the previous one before publishing: nothing else changed except what is listed here and the cards the sources added since the last rebuild.
+The database now has 163,717 cards. It was rebuilt in full from the sources (all languages) and compared with the previous one before publishing: nothing else changed except what is listed here and the cards the sources added since the last rebuild.
 
 **Simplified Chinese (`zh-cn`): 67 sets from CardTrader and Cardmarket** (6,704 cards; the language now has 91 sets)
 - Collect 151 (`151C`, 188 cards) with its Master Ball reverse holos as variants (CardTrader blueprints only: Cardmarket has no product for them).
@@ -12,6 +12,12 @@ The database now has 163,533 cards. It was rebuilt in full from the sources (all
 - Cards have the English name from Cardmarket, number and rarity from CardTrader; most have an image (Chinese cards with an image: 79.5%, was 69.9%).
 - CSV8 and CSV9.5 cards now carry their Poké Ball and Master Ball reverse holo blueprints.
 - Sets already in the database are unchanged: CS1a-CS4b, CSMPiC, and CSV8-CSV10 and 30th Anniversary (written by hand).
+
+**EX Legend Maker in Traditional Chinese and Italian** (184 cards, from Bulbapedia's EX Legend Maker page)
+- `zh-tw:ex12` EX 傳說的締造者, released 23 June 2006: 92 cards, Normal and Holo only (the Chinese edition had no Reverse Holos and no Pikachu Secret Rare). Pokémon have their Chinese name, trainers and energies keep the English one; English set name EX Legend Maker.
+- `it:ex12` EX La Leggenda di Mew: all 93 cards with Reverse Holos (it only had the Pikachu δ).
+- No source lists these sets: the cards are copies of the English ones (number, rarity, illustrator, Cardmarket product for prices), without images. The generator's new `data/model/set-copies.tsv` describes them.
+- There is no Portuguese edition, although Bulbapedia's language list mentions one.
 
 **Corrections**
 - Japanese Diamond & Pearl sets (Moonlit Pursuit `DP4m`, `dp2-sol`, `dad`, `cfm`, `dp2-bas`, `dp5`) take their Pokoin images from Pokoin's own set lists: their DPBP numbers were not read, so the images were guessed from CardTrader blueprints, and some were other cards (Omastar Lv.53, `ja:DP4m-169`, showed a Bronzong). This replaces the hand fix for Omastar published earlier the same day.
