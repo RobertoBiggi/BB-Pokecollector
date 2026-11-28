@@ -1,10 +1,10 @@
 package com.robertobiggi.cardcollection.core
 
 import com.robertobiggi.cardcollection.core.model.CatalogUpdate
-import org.junit.Assert.assertEquals
-import org.junit.Assert.assertFalse
-import org.junit.Assert.assertTrue
-import org.junit.Test
+import org.junit.jupiter.api.Assertions.assertEquals
+import org.junit.jupiter.api.Assertions.assertFalse
+import org.junit.jupiter.api.Assertions.assertTrue
+import org.junit.jupiter.api.Test
 
 class CatalogUpdateTest {
 
@@ -56,6 +56,15 @@ class CatalogUpdateTest {
         assertEquals(null, CatalogUpdate.replacementOf("ja:ebb-078", emptyList()))
         assertEquals(null, CatalogUpdate.replacementOf("ja:ebb-078", listOf("ja:EBB-078", "ja:xx-078")))
         assertEquals(null, CatalogUpdate.replacementOf("ja:ebb-078", listOf("ja:ebb-078")))
+    }
+
+    @Test
+    fun `una carta rinumerata e la stessa se ha lo stesso prodotto Cardmarket nella stessa lingua`() {
+        // Hail Blizzard: ja:hab-Cardmarket569472 diventa ja:hab-001, il numero cambia ma il prodotto no
+        assertEquals(CatalogUpdate.productKey("ja", 569472), CatalogUpdate.productKey("JA", 569472))
+        assertFalse(CatalogUpdate.productKey("ja", 569472) == CatalogUpdate.productKey("en", 569472))
+        assertFalse(CatalogUpdate.productKey("ja", 569472) == CatalogUpdate.productKey("ja", 569473))
+        assertEquals("ja:hab-001", CatalogUpdate.replacementOf("ja:hab-Cardmarket569472", listOf("ja:hab-001")))
     }
 
     @Test

@@ -45,7 +45,17 @@ object CatalogUpdate {
         listOf(language, name, localId).joinToString("|") { part -> part.lowercase().filter { it.isLetterOrDigit() } }
 
     /**
-     * The card that replaces a removed one: the only card of the new database with the same [replacementKey] and a different id.
+     * Key that tells whether two cards with different ids are the same Cardmarket product in the same language: covers the cards whose number
+     * changes, so [replacementKey] differs (Hail Blizzard went from `ja:hab-Cardmarket569472` to `ja:hab-001` when CardTrader gave it numbers).
+     * The language is part of the key because a Cardmarket product is shared by the prints of a card in different languages.
+     * @param language String - card language.
+     * @param cardmarketId Int - Cardmarket product of the card.
+     * @return String - comparison key.
+     */
+    fun productKey(language: String, cardmarketId: Int): String = "${language.lowercase()}|$cardmarketId"
+
+    /**
+     * The card that replaces a removed one: the only card of the new database with the same [replacementKey] (or [productKey]) and a different id.
      * @param removedId String - id of the card the database no longer lists.
      * @param candidates List<String> - ids of the cards of the new database with the same key.
      * @return String? - id of the replacement, null if there is none or it is ambiguous.

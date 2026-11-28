@@ -132,6 +132,7 @@ class CatalogRepository(
         val queries = dao.enabledQueriesOf(collectionId)
         val refreshed = HashSet<String>()
         val byKey = HashMap<String, MutableList<String>>()
+        val byProduct = HashMap<String, MutableList<String>>()
         var saved = 0
         var emptySets = 0
         for ((index, query) in queries.withIndex()) {
@@ -151,6 +152,7 @@ class CatalogRepository(
                         saveCard(card, legacyQueryId = query.id, fresh = true, imageKey = keys[card.id])
                         refreshed += card.id
                         byKey.getOrPut(CatalogUpdate.replacementKey(card.language.code, card.name, card.localId)) { mutableListOf() } += card.id
+                        card.cardmarketId?.let { byProduct.getOrPut(CatalogUpdate.productKey(card.language.code, it)) { mutableListOf() } += card.id }
                         dao.insertMembership(CollectionCardEntity(collectionId, card.id, query.id))
                         if (kind.isSet) applySetPolicy(collectionId, card, kind)
                         saved++
@@ -166,7 +168,7 @@ class CatalogRepository(
         val missingOthers = refreshOtherCards(collectionId, refreshed)
         db.withTransaction {
             dao.clearRemoved(collectionId)
-            for (id in (stale + missingOthers).distinct()) dao.markRemoved(collectionId, id, removedNote(id, byKey))
+            for (id in (stale + missingOthers).distinct()) dao.markRemoved(collectionId, id, removedNote(id, byKey, byProduct))
         }
         // Images only for this collection's cards: updating one collection must not download (or touch) those of the others.
         forgetMissingImageFiles(dao.visibleCardsOf(collectionId))
@@ -177,14 +179,18 @@ class CatalogRepository(
     }
 
     /**
-     * Why a card is no longer in the database: another card with the same name and number replaces it (its id changed), or nothing does.
+     * Why a card is no longer in the database: another card with the same name and number replaces it (its id changed), or, failing that, the
+     * only card with the same Cardmarket product (its number changed too), or nothing does.
      * @param cardId String - id of the card the database no longer lists.
      * @param byKey Map<String, List<String>> - ids of the cards found in this update, by [CatalogUpdate.replacementKey].
+     * @param byProduct Map<String, List<String>> - ids of the cards found in this update, by [CatalogUpdate.productKey].
      * @return String? - `replaced:<id>` or null.
      */
-    private suspend fun removedNote(cardId: String, byKey: Map<String, List<String>>): String? {
+    private suspend fun removedNote(cardId: String, byKey: Map<String, List<String>>, byProduct: Map<String, List<String>>): String? {
         val card = dao.getCard(cardId) ?: return null
-        val replacement = CatalogUpdate.replacementOf(cardId, byKey[CatalogUpdate.replacementKey(card.language, card.name, card.localId)].orEmpty()) ?: return null
+        val replacement = CatalogUpdate.replacementOf(cardId, byKey[CatalogUpdate.replacementKey(card.language, card.name, card.localId)].orEmpty())
+            ?: card.cardmarketId?.let { CatalogUpdate.replacementOf(cardId, byProduct[CatalogUpdate.productKey(card.language, it)].orEmpty()) }
+            ?: return null
         return CatalogUpdate.REPLACED_PREFIX + replacement
     }
 
